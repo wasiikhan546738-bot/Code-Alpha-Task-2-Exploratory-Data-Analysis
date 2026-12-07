@@ -1,0 +1,13 @@
+Dataset: sample_books_dataset.csv\nRows: 60\nColumns: 6\n\nMissing values:\nTitle           0
+Price           0
+Rating          0
+Availability    0
+Page            0
+Product_URL     0\n\nDuplicate rows: 0\n\nPrice statistics:\ncount    60.000000
+mean     30.922500
+std      13.245577
+min       9.490000
+25%      18.310000
+50%      32.985000
+75%      42.437500
+max      54.870000
