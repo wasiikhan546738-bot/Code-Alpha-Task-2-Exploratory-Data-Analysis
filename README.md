@@ -1,5 +1,4 @@
 # CodeAlpha Task 2 — Exploratory Data Analysis (EDA)
-# CodeAlpha Task 2 – Exploratory Data Analysis (EDA)
 
 ## Objective
 Ask meaningful questions, inspect dataset structure and data types, identify patterns and potential anomalies, validate assumptions with statistics, and check data quality.
